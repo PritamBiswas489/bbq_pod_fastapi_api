@@ -1,0 +1,70 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ===============================
+# Virtual environments
+# ===============================
+venv/
+.env/
+.env.*
+.envrc
+
+# ===============================
+# FastAPI / Uvicorn / Gunicorn
+# ===============================
+*.log
+gunicorn.pid
+uvicorn.log
+
+# ===============================
+# OS / Editor files
+# ===============================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===============================
+# Testing / Coverage
+# ===============================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ===============================
+# SQLite / Local DB
+# ===============================
+*.sqlite3
+*.db
+
+# ===============================
+# Secrets
+# ===============================
+*.pem
+*.key
+secrets.yaml
+secrets.json
+
+# ===============================
+# Uploads / Media
+# ===============================
+uploads/
+media/
+
+# ===============================
+# Docker (if not using)
+# ===============================
+Dockerfile
+docker-compose.yml
